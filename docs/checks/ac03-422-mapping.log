@@ -1,0 +1,15 @@
+# AC3：422 字段错误显示到对应字段下方
+# 命令: npx vitest run tests/ac03-422-mapping.test.tsx --reporter=verbose
+# 结果: exit 0
+
+RUN  v2.1.9 <repo>
+
+ ✓ tests/ac03-422-mapping.test.tsx > AC3：接口返回 422 后字段下显示错误信息 > FastAPI 风格 detail.loc 映射到对应字段 1361ms
+ ✓ tests/ac03-422-mapping.test.tsx > AC3：接口返回 422 后字段下显示错误信息 > {errors: {field: message}} 结构同样映射到字段下 530ms
+ ✓ tests/ac03-422-mapping.test.tsx > AC3：接口返回 422 后字段下显示错误信息 > 修改该字段后错误提示自动清除 476ms
+ ✓ tests/ac03-422-mapping.test.tsx > AC3：接口返回 422 后字段下显示错误信息 > 非 422 错误显示整体提示，而不是字段错误
+
+ Test Files  1 passed (1)
+      Tests  4 passed (4)
+   Start at  10:11:17
+   Duration  35.67s (transform 10.74s, setup 598ms, collect 24.39s, tests 2.64s, environment 1.47s, prepare 178ms)

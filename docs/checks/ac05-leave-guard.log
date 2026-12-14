@@ -1,0 +1,16 @@
+# AC5：有未保存修改时跳转路由弹出确认框
+# 命令: npx vitest run tests/ac05-leave-guard.test.tsx --reporter=verbose
+# 结果: exit 0
+
+RUN  v2.1.9 <repo>
+
+ ✓ tests/ac05-leave-guard.test.tsx > AC5：有未保存修改时跳转路由弹出确认框 > 没有修改时直接跳转，不弹确认框
+ ✓ tests/ac05-leave-guard.test.tsx > AC5：有未保存修改时跳转路由弹出确认框 > 有修改时拦截跳转并弹出确认框，选择留下则停在原页面 762ms
+ ✓ tests/ac05-leave-guard.test.tsx > AC5：有未保存修改时跳转路由弹出确认框 > 确认离开后路由才切换
+ ✓ tests/ac05-leave-guard.test.tsx > AC5：有未保存修改时跳转路由弹出确认框 > 存在未保存修改时注册 beforeunload 拦截
+ ✓ tests/ac05-leave-guard.test.tsx > AC5：有未保存修改时跳转路由弹出确认框 > 演示页：修改后点击导航链接弹确认框，确认后进入列表页 1172ms
+
+ Test Files  1 passed (1)
+      Tests  5 passed (5)
+   Start at  10:12:46
+   Duration  29.48s (transform 8.60s, setup 802ms, collect 19.81s, tests 2.37s, environment 1.41s, prepare 193ms)

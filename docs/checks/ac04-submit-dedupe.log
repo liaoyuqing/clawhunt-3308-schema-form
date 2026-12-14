@@ -1,0 +1,13 @@
+# AC4：连续点击提交 3 次只触发 1 次 onSubmit
+# 命令: npx vitest run tests/ac04-submit-dedupe.test.tsx --reporter=verbose
+# 结果: exit 0
+
+RUN  v2.1.9 <repo>
+
+ ✓ tests/ac04-submit-dedupe.test.tsx > AC4：连续快速点击提交 3 次只触发 1 次 onSubmit > 同一时刻调用三次 submit 只触发一次 onSubmit 464ms
+ ✓ tests/ac04-submit-dedupe.test.tsx > AC4：连续快速点击提交 3 次只触发 1 次 onSubmit > 按钮连点三次只触发一次，提交期间按钮为加载态
+
+ Test Files  1 passed (1)
+      Tests  2 passed (2)
+   Start at  10:12:03
+   Duration  32.87s (transform 9.29s, setup 688ms, collect 22.23s, tests 756ms, environment 2.50s, prepare 244ms)

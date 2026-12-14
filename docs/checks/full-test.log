@@ -1,0 +1,50 @@
+# 全量测试
+# 命令: npm test（即 vitest run）
+# 结果: exit 0
+
+> clawhunt-3308-schema-form@1.0.0 test
+> vitest run
+
+
+ RUN  v2.1.9 <repo>
+
+ ✓ tests/money.test.ts (8 tests) 16ms
+ ✓ tests/layout.test.tsx (3 tests) 295ms
+ ✓ tests/async-select.test.tsx (4 tests) 895ms
+   ✓ SchemaForm 异步 select 集成 > 字段渲染后自动加载选项 607ms
+ ✓ tests/ac04-submit-dedupe.test.tsx (2 tests) 1062ms
+   ✓ AC4：连续快速点击提交 3 次只触发 1 次 onSubmit > 同一时刻调用三次 submit 只触发一次 onSubmit 691ms
+   ✓ AC4：连续快速点击提交 3 次只触发 1 次 onSubmit > 按钮连点三次只触发一次，提交期间按钮为加载态 367ms
+ ✓ tests/ac02-visible-when.test.tsx (2 tests) 1617ms
+   ✓ AC2：visibleWhen 为 false 的字段不出现在提交数据中 > 切换会员类型后字段隐藏，且隐藏字段不参与提交 1348ms
+ ✓ tests/ac01-money.test.tsx (4 tests) 1829ms
+   ✓ AC1：money 字段输入 1234.56，表单值为整数分 123456 > onValuesChange 收到的值是 123456 596ms
+   ✓ AC1：money 字段输入 1234.56，表单值为整数分 123456 > 提交数据中的金额是整数分（number 类型） 737ms
+   ✓ AC1：money 字段输入 1234.56，表单值为整数分 123456 > 0.1 元与 19.99 元不产生浮点误差 308ms
+ ✓ tests/containers.test.tsx (5 tests) 1856ms
+   ✓ FormModal 容器 > 打开后渲染标题与表单，提交把值交给 onSubmit 1138ms
+   ✓ FormDrawer 容器 > 打开后渲染标题与表单，提交把值交给 onSubmit 383ms
+ ✓ tests/ac03-422-mapping.test.tsx (4 tests) 2474ms
+   ✓ AC3：接口返回 422 后字段下显示错误信息 > FastAPI 风格 detail.loc 映射到对应字段 1093ms
+   ✓ AC3：接口返回 422 后字段下显示错误信息 > {errors: {field: message}} 结构同样映射到字段下 483ms
+   ✓ AC3：接口返回 422 后字段下显示错误信息 > 修改该字段后错误提示自动清除 506ms
+   ✓ AC3：接口返回 422 后字段下显示错误信息 > 非 422 错误显示整体提示，而不是字段错误 388ms
+ ✓ tests/validation.test.tsx (7 tests) 2823ms
+   ✓ 校验规则 > required 在空值时报错且不提交 894ms
+   ✓ 校验规则 > pattern 不匹配时给出自定义文案 573ms
+   ✓ 校验规则 > pattern 匹配时通过并提交 507ms
+ ✓ tests/fields.test.tsx (7 tests) 3402ms
+   ✓ 字段类型渲染 > 14 种字段类型都渲染对应控件 648ms
+   ✓ 字段类型渲染 > checkbox 组可多选 746ms
+   ✓ 字段类型渲染 > switch 切换为布尔值 329ms
+   ✓ 字段类型渲染 > phone 失焦后规范化展示，表单值为 11 位数字 813ms
+   ✓ 字段类型渲染 > 已有值通过提交透传（select / date / dateRange / cascader / multiSelect / money） 402ms
+ ✓ tests/ac05-leave-guard.test.tsx (5 tests) 3725ms
+   ✓ AC5：有未保存修改时跳转路由弹出确认框 > 有修改时拦截跳转并弹出确认框，选择留下则停在原页面 1191ms
+   ✓ AC5：有未保存修改时跳转路由弹出确认框 > 确认离开后路由才切换 413ms
+   ✓ AC5：有未保存修改时跳转路由弹出确认框 > 演示页：修改后点击导航链接弹确认框，确认后进入列表页 1888ms
+
+ Test Files  11 passed (11)
+      Tests  51 passed (51)
+   Start at  10:15:11
+   Duration  59.26s (transform 11.51s, setup 13.17s, collect 445.00s, tests 19.99s, environment 41.29s, prepare 3.59s)

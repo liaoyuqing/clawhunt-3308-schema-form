@@ -1,0 +1,15 @@
+# AC1：money 字段输入 1234.56 元，表单值为 123456 分
+# 命令: npx vitest run tests/ac01-money.test.tsx
+# 结果: exit 0
+
+RUN  v2.1.9 <repo>
+
+ ✓ tests/ac01-money.test.tsx > AC1：money 字段输入 1234.56，表单值为整数分 123456 > onValuesChange 收到的值是 123456 619ms
+ ✓ tests/ac01-money.test.tsx > AC1：money 字段输入 1234.56，表单值为整数分 123456 > 提交数据中的金额是整数分（number 类型） 638ms
+ ✓ tests/ac01-money.test.tsx > AC1：money 字段输入 1234.56，表单值为整数分 123456 > 0.1 元与 19.99 元不产生浮点误差
+ ✓ tests/ac01-money.test.tsx > AC1：money 字段输入 1234.56，表单值为整数分 123456 > 超过两位小数时给出格式提示，且不写入表单值
+
+ Test Files  1 passed (1)
+      Tests  4 passed (4)
+   Start at  10:08:53
+   Duration  42.92s (transform 11.67s, setup 879ms, collect 31.69s, tests 1.70s, environment 2.56s, prepare 250ms)
